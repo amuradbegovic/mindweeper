@@ -1,6 +1,6 @@
 # Mindweeper 
 
-Mindweeper is an open source clone of the famous Windows Minesweeper game. It even supports the original game's icons/assets, providing a basically pixel-perfect, cross-platform classic minesweeper experience to players. WIP.
+Mindweeper is an open source clone of the famous Windows Minesweeper game. It even supports the original game's icons/assets, providing a basically pixel-perfect, cross-platform classic minesweeper experience to players. 
 
 
 <!--
